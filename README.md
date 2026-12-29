@@ -16,4 +16,4 @@ Python · TypeScript · JavaScript · Django · FastAPI · Next.js · React · P
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/samuel-de-albuquerque-borges-46b0b32aa/)
+[LinkedIn](https://www.linkedin.com/in/samuel-de-albuquerque-borges/)
